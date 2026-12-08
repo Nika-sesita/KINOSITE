@@ -1617,5 +1617,132 @@ const MOVIES_DB = [
         category: "comedy georgian",
         story: "პოლიკარპე კაკაბაძის პიესის მიხედვით გადაღებული სატირული კომედია ყვარყვარე თუთაბერის თავგადასავალზე.",
         showOnHome: false
+    },
+
+    {
+        id: "insidious-1",
+        titleGeo: "ასტრალი",
+        titleEng: "Insidious",
+        img: "movies/insidious-1.webp",
+        video: "",
+        videos: {
+            geo: "",
+            eng: "",
+            rus: ""
+        },
+        trailer: "https://www.youtube.com/embed/zuZnRUcoWos",
+        rating: "6.8",
+        year: "2010",
+        duration: "1 სთ 43 წთ",
+        lang: "GEO",
+        genres: ["საშინელებათა", "თრილერი", "დეტექტივი"],
+        category: "popular horror",
+        story: "ახალ სახლში გადასვლის შემდეგ ლამბერტების ოჯახის ვაჟი აუხსნელ კომაში ვარდება, მშობლები კი აღმოაჩენენ, რომ ბავშვის სული ბნელ განზომილებაში — ასტრალშია გამომწყვდეული.",
+        showOnHome: true
+    },
+    {
+        id: "insidious-2",
+        titleGeo: "ასტრალი: თავი 2",
+        titleEng: "Insidious: Chapter 2",
+        img: "movies/insidious-2.webp",
+        video: "",
+        videos: {
+            geo: "",
+            eng: "",
+            rus: ""
+        },
+        trailer: "https://www.youtube.com/embed/fBbi4NeebAk",
+        rating: "6.6",
+        year: "2013",
+        duration: "1 სთ 46 წთ",
+        lang: "GEO",
+        genres: ["საშინელებათა", "თრილერი", "დეტექტივი"],
+        category: "popular horror",
+        story: "ლამბერტების ოჯახი ცდილობს ჩვეულ ცხოვრებას დაუბრუნდეს, თუმცა წარსულის საშინელი საიდუმლო კვლავ აკავშირებს მათ სულების სამყაროსთან.",
+        showOnHome: false
+    },
+    {
+        id: "insidious-3",
+        titleGeo: "ასტრალი: თავი 3",
+        titleEng: "Insidious: Chapter 3",
+        img: "movies/insidious-3.webp",
+        video: "",
+        videos: {
+            geo: "",
+            eng: "",
+            rus: ""
+        },
+        trailer: "https://www.youtube.com/embed/3HxEXnVSr1w",
+        rating: "6.1",
+        year: "2015",
+        duration: "1 სთ 37 წთ",
+        lang: "GEO",
+        genres: ["საშინელებათა", "თრილერი"],
+        category: "horror",
+        story: "პრიქველი ლამბერტების ოჯახის ამბამდე — ექსტრასენსი ელის რაინერი თინეიჯერ გოგონას ეხმარება, რომელიც გარდაცვლილ დედასთან დაკავშირების მცდელობისას ბოროტ სულს იზიდავს.",
+        showOnHome: false
+    },
+    {
+        id: "insidious-4",
+        titleGeo: "ასტრალი: უკანასკნელი გასაღები",
+        titleEng: "Insidious: The Last Key",
+        img: "movies/insidious-4.webp",
+        video: "",
+        videos: {
+            geo: "",
+            eng: "",
+            rus: ""
+        },
+        trailer: "https://www.youtube.com/embed/acQyrwQyCOk",
+        rating: "5.7",
+        year: "2018",
+        duration: "1 სთ 43 წთ",
+        lang: "GEO",
+        genres: ["საშინელებათა", "თრილერი", "დეტექტივი"],
+        category: "horror",
+        story: "პარაფსიქოლოგი ელის რაინერი ნიუ-მექსიკოში, საკუთარ ბავშვობის სახლში ბრუნდება, სადაც მის მიერ წლების წინ გაღვიძებულ დემონს უნდა დაუპირისპირდეს.",
+        showOnHome: false
+    },
+    {
+        id: "insidious-5",
+        titleGeo: "ასტრალი: წითელი კარი",
+        titleEng: "Insidious: The Red Door",
+        img: "movies/insidious-5.webp",
+        video: "",
+        videos: {
+            geo: "",
+            eng: "",
+            rus: ""
+        },
+        trailer: "https://www.youtube.com/embed/ZuQuOnYnr3Q",
+        rating: "5.5",
+        year: "2023",
+        duration: "1 სთ 47 წთ",
+        lang: "GEO",
+        genres: ["საშინელებათა", "თრილერი", "დეტექტივი"],
+        category: "popular horror",
+        story: "ჯოშ ლამბერტი და მისი უკვე გაზრდილი ვაჟი დალტონი იძულებულნი არიან წარსულის დავიწყებული მოგონებები გააცოცხლონ და წითელი კარის მიღმა დამალულ კოშმარს სამუდამოდ წერტილი დაუსვან.",
+        showOnHome: false
+    },
+    {
+        id: "insidious-6",
+        titleGeo: "ასტრალი 6",
+        titleEng: "Insidious: The Bleeding World",
+        img: "movies/insidious-6.webp",
+        video: "",
+        videos: {
+            geo: "",
+            eng: "",
+            rus: ""
+        },
+        trailer: "https://www.youtube.com/embed/ZuQuOnYnr3Q",
+        rating: "6.5",
+        year: "2026",
+        duration: "1 სთ 45 წთ",
+        lang: "GEO",
+        genres: ["საშინელებათა", "თრილერი", "დეტექტივი"],
+        category: "popular 2026 horror",
+        story: "ასტრალის ფრენჩაიზის ახალი ნაწილი, სადაც ბნელი განზომილების ძალები კვლავ ცდილობენ ცოცხალთა სამყაროში შემოჭრას და ახალი მსხვერპლის პოვნას.",
+        showOnHome: true
     }
 ];
